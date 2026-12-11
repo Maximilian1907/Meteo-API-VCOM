@@ -1,0 +1,8 @@
+shell.env
+.env
+out/
+*.csv
+*.xlsx
+*.json
+__pycache__/
+*.egg-info/
